@@ -66,10 +66,38 @@
                       Website: www.ajman.ac.ae
                     </a>
                   </div>
-                  <button
+                  <a href="{% url 'landing_page:university_detail' %}"
                     class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
                     Explore
-                  </button>
+                  </a>
+                </div>
+                <div
+                  class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCta6Pfgxgy0HJPtvWlVSlHdsXiB8PNb0aqzH8hbT31caNryT19TwKE5GfMScoDQbVSMJ_Uv_nC6O6Dzfg4pd7foWby4UK3aIxw6P0YgQk41B0ezhedt98JATXqQXjwVArhEJ7xYd4_pbtfHH6T-lTbZD0_CowONEsN6p8c6FG1b3suRvMFFYop-QzkrtaLjT6dIQWG_THm6TRALPJT7hTFfD2PkzUaJD0knJ1oTW90jNfo97TqGDmz6PqCXDU5yBAwYpqIYAfb3J10');">
+                </div>
+              </div>
+               <div
+                class="flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-background-dark p-4 shadow-md hover:shadow-lg transition-shadow duration-300">
+                <div class="flex flex-[2_2_0px] flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">
+                      Ajman University
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      University Street, Al Jurf, Ajman, UAE
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      Contact: +971 6 748 2222 | Email: info@ajman.ac.ae
+                    </p>
+                    <a class="text-primary-darker dark:text-primary hover:underline text-sm font-medium"
+                      href="https://www.ajman.ac.ae">
+                      Website: www.ajman.ac.ae
+                    </a>
+                  </div>
+                  <a href="{% url 'landing_page:university_detail' %}"
+                    class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
+                    Explore
+                  </a>
                 </div>
                 <div
                   class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
@@ -104,10 +132,10 @@
                       Website: www.sharjah.ac.ae
                     </a>
                   </div>
-                  <button
+                  <a href="{% url 'landing_page:university_detail' %}"
                     class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
                     Explore
-                  </button>
+                  </a>
                 </div>
                 <div
                   class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
@@ -142,10 +170,10 @@
                       Website: www.zu.ac.ae
                     </a>
                   </div>
-                  <button
+                  <a href="{% url 'landing_page:university_detail' %}"
                     class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
                     Explore
-                  </button>
+                  </a>
                 </div>
                 <div
                   class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
@@ -172,8 +200,10 @@ document.addEventListener("DOMContentLoaded", function () {
       const container = section.querySelector(".universities-container");
       if (!container) return;
       if (view === "Grid") {
+        container.classList.remove("space-y-4");
         container.classList.add("grid", "grid-cols-1", "sm:grid-cols-2", "gap-6");
       } else {
+        container.classList.add("space-y-4");
         container.classList.remove("grid", "grid-cols-1", "sm:grid-cols-2", "gap-6");
       }
     });

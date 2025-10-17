@@ -1,0 +1,79 @@
+{% extends "landing_page/base.html" %} 
+
+{% block title %}About{% endblock %} 
+
+{% block content %}
+<main class="flex-grow">
+  <section class="py-20 sm:py-24 lg:py-32">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <p class="text-base font-semibold text-primary">About Us</p>
+        <h2
+          class="mt-2 text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl"
+        >
+          Guiding Your Educational Journey in the UAE
+        </h2>
+        <p
+          class="mt-6 max-w-2xl mx-auto text-lg leading-8 text-gray-600 dark:text-gray-400"
+        >
+          TrikonED is a student-friendly platform that lists all universities in
+          the UAE, allowing users to browse, explore details, and submit
+          application data directly.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 sm:py-24 bg-white dark:bg-background-dark/50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
+        <div class="flex flex-col gap-y-12">
+          <div>
+            <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+              Our Mission
+            </h3>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">
+              To empower students in the UAE to make informed decisions about
+              their higher education journey. We strive to provide a
+              comprehensive and user-friendly platform that connects students
+              with the best universities and courses, facilitating a seamless
+              application process.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+              Our Vision
+            </h3>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">
+              To become the leading educational platform in the UAE, recognized
+              for our commitment to student success and our ability to bridge
+              the gap between students and universities. We aim to continuously
+              innovate and expand our services.
+            </p>
+          </div>
+        </div>
+        <div
+          class="bg-gradient-to-br from-primary/10 to-primary/5 dark:from-primary/20 dark:to-primary/10 rounded-xl p-6 lg:p-8 shadow-lg"
+        >
+          <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+            Why Choose Us?
+          </h3>
+          <p class="mt-4 text-gray-600 dark:text-gray-400">
+            TrikonED offers a unique combination of features and benefits. We
+            provide detailed information on all UAE universities, a streamlined
+            application process, and personalized support to help students
+            navigate their educational choices.
+          </p>
+          <div class="mt-8 flex">
+            <button
+              class="rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold hover:opacity-90 transition-opacity"
+            >
+              <span class="truncate">Contact Us</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+{% endblock %}

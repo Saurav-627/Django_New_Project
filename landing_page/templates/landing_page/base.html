@@ -23,6 +23,8 @@
               primary: "#1EB05B",
               "background-light": "#f6f7f8",
               "background-dark": "#101a22",
+              "login-background-light": "linear-gradient(to bottom right, #e0f2fe, #f6f7f8)",
+              "login-background-dark": "linear-gradient(to bottom right, #101922, #1e293b)",
             },
             fontFamily: {
               display: ["Inter", "sans-serif"],
@@ -71,15 +73,15 @@
                         </div>
                         <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
                             <div class="flex items-center gap-9">
-                                <a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="#">About</a>
+                                <a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="{% url 'landing_page:about_page' %}">About</a>
                             </div>
                             <div class="flex gap-2">
-                                <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-background-light dark:bg-background-dark border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white text-sm font-bold hover:bg-slate-100 dark:hover:bg-slate-800">
+                                <a href="{% url 'landing_page:login_page' %}" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-background-light dark:bg-background-dark border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white text-sm font-bold hover:bg-slate-100 dark:hover:bg-slate-800">
                                     <span class="truncate">Login</span>
-                                </button>
-                                <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-primary/90">
+                                </a">
+                                <a href="{% url 'landing_page:signup_page' %}" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-primary/90">
                                     <span class="truncate">Register</span>
-                                </button>
+                                </a>
                             </div>
                         </div>
                         <div class="md:hidden">
