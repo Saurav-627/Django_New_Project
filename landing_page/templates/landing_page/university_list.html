@@ -1,0 +1,186 @@
+{% extends "landing_page/base.html" %}
+{% block title %}Universities{% endblock %}
+{% block content %}
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden group/design-root">
+  <div class="layout-container flex h-full grow flex-col">
+    <div class="container mx-auto px-6 sm:px-8 lg:px-12 py-10">
+      <div class="flex flex-col lg:flex-row gap-10">
+        <!-- Sidebar A-Z -->
+        <aside class="w-full lg:w-20 flex-shrink-0">
+          <div class="sticky top-24">
+            <div class="flex lg:flex-col justify-center gap-1 p-2 rounded-lg bg-white dark:bg-background-dark shadow-sm">
+              {% for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" %}
+              <a href="#{{ letter }}"
+                class="flex items-center justify-center size-8 rounded-md text-text-secondary-light dark:text-text-secondary-dark hover:bg-primary/20 dark:hover:bg-primary-darker/20 hover:text-primary-darker dark:hover:text-primary text-sm font-bold">
+                {{ letter }}
+              </a>
+              {% endfor %}
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main content -->
+        <main class="flex-1">
+          <!-- Header with toggle -->
+          <div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+            <h1 class="text-text-light dark:text-text-dark text-4xl font-black tracking-tighter">
+              Universities in the UAE
+            </h1>
+            <div
+              class="flex h-10 w-full max-w-xs items-center justify-center rounded-lg bg-white dark:bg-background-dark p-1 shadow-sm">
+              <label
+                class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-3 has-[:checked]:bg-primary/20 dark:has-[:checked]:bg-primary-darker/30 has-[:checked]:shadow-inner has-[:checked]:text-primary-darker dark:has-[:checked]:text-primary text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium transition-all">
+                <span class="truncate">List</span>
+                <input checked class="invisible w-0" name="view-toggle" type="radio" value="List" />
+              </label>
+              <label
+                class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-3 has-[:checked]:bg-primary/20 dark:has-[:checked]:bg-primary-darker/30 has-[:checked]:shadow-inner has-[:checked]:text-primary-darker dark:has-[:checked]:text-primary text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium transition-all">
+                <span class="truncate">Grid</span>
+                <input class="invisible w-0" name="view-toggle" type="radio" value="Grid" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Section A -->
+          <div class="mb-10 university-section" id="A">
+            <h2
+              class="text-2xl font-bold text-primary-darker dark:text-primary mb-4 pb-2 border-b border-primary/20 dark:border-primary-darker/20">
+              A
+            </h2>
+            <div class="universities-container space-y-4">
+              <div
+                class="flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-background-dark p-4 shadow-md hover:shadow-lg transition-shadow duration-300">
+                <div class="flex flex-[2_2_0px] flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">
+                      Ajman University
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      University Street, Al Jurf, Ajman, UAE
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      Contact: +971 6 748 2222 | Email: info@ajman.ac.ae
+                    </p>
+                    <a class="text-primary-darker dark:text-primary hover:underline text-sm font-medium"
+                      href="https://www.ajman.ac.ae">
+                      Website: www.ajman.ac.ae
+                    </a>
+                  </div>
+                  <button
+                    class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
+                    Explore
+                  </button>
+                </div>
+                <div
+                  class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCta6Pfgxgy0HJPtvWlVSlHdsXiB8PNb0aqzH8hbT31caNryT19TwKE5GfMScoDQbVSMJ_Uv_nC6O6Dzfg4pd7foWby4UK3aIxw6P0YgQk41B0ezhedt98JATXqQXjwVArhEJ7xYd4_pbtfHH6T-lTbZD0_CowONEsN6p8c6FG1b3suRvMFFYop-QzkrtaLjT6dIQWG_THm6TRALPJT7hTFfD2PkzUaJD0knJ1oTW90jNfo97TqGDmz6PqCXDU5yBAwYpqIYAfb3J10');">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section S -->
+          <div class="mb-10 university-section" id="S">
+            <h2
+              class="text-2xl font-bold text-primary-darker dark:text-primary mb-4 pb-2 border-b border-primary/20 dark:border-primary-darker/20">
+              S
+            </h2>
+            <div class="universities-container space-y-4">
+              <div
+                class="flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-background-dark p-4 shadow-md hover:shadow-lg transition-shadow duration-300">
+                <div class="flex flex-[2_2_0px] flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">
+                      University of Sharjah
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      University City, Sharjah, UAE
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      Contact: +971 6 558 5000 | Email: info@sharjah.ac.ae
+                    </p>
+                    <a class="text-primary-darker dark:text-primary hover:underline text-sm font-medium"
+                      href="https://www.sharjah.ac.ae">
+                      Website: www.sharjah.ac.ae
+                    </a>
+                  </div>
+                  <button
+                    class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
+                    Explore
+                  </button>
+                </div>
+                <div
+                  class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtZp0KNKriJ8Y9qM4x6FJ2vHAbGdKSTsEJtfgcN6ws4Sv07mOk0u7FQlKVygjMPRC3Q690a2q2BrMMALLiHKSE745oAyWxAaw-bRvke7MZcw7qG0q4ZFaphZJ0xbH2DjJVGIndF5pUaq0Z-dB5OfhXfnQLjAdwLzkUypi4-UoaAJQZ_fPZRqcB9zenyOWFIaS6_mSgnwb831KjIRPQjNUmS3cXHEHRHa9Tb12BvbwDdmJ5HcIQvxtMboCNr88iYjLJZoZIesQI69KG');">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section Z -->
+          <div class="mb-10 university-section" id="Z">
+            <h2
+              class="text-2xl font-bold text-primary-darker dark:text-primary mb-4 pb-2 border-b border-primary/20 dark:border-primary-darker/20">
+              Z
+            </h2>
+            <div class="universities-container space-y-4">
+              <div
+                class="flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-background-dark p-4 shadow-md hover:shadow-lg transition-shadow duration-300">
+                <div class="flex flex-[2_2_0px] flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">
+                      Zayed University
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      Academic City, Dubai, UAE
+                    </p>
+                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">
+                      Contact: +971 2 599 3111 | Email: info@zu.ac.ae
+                    </p>
+                    <a class="text-primary-darker dark:text-primary hover:underline text-sm font-medium"
+                      href="https://www.zu.ac.ae">
+                      Website: www.zu.ac.ae
+                    </a>
+                  </div>
+                  <button
+                    class="flex items-center justify-center h-9 px-4 bg-primary text-white rounded-lg text-sm font-medium w-fit hover:bg-primary-darker transition-colors shadow-sm hover:shadow-md">
+                    Explore
+                  </button>
+                </div>
+                <div
+                  class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWffQCjZ3DjL27WSOY-12duTiWBA6MTbMgw9tMqSI_XWD4FH8QGUqX0azX4OdmXpj3YFRfnmNJqWXezP-SidJhp-vM1IfJKQ7oPcMhDms_sBzZhGw75YPIb_mX3PVLZTyS1K5Smr9sTNBnX7U5Ny3ZS9KOuwGtwHD7QaDQXfHpX8uYFVc-AtPUf2288-wQixhkVe0oGvXJe8IttxjDeD0zzt6WSk0223ASksBsCltnwCJEbMUg1KrhoTzhq44bqSmTOLdWbC4fRAml');">
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JS toggle -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const listViewRadio = document.querySelector('input[value="List"]');
+  const gridViewRadio = document.querySelector('input[value="Grid"]');
+  const universitySections = document.querySelectorAll(".university-section");
+
+  function setView(view) {
+    universitySections.forEach((section) => {
+      const container = section.querySelector(".universities-container");
+      if (!container) return;
+      if (view === "Grid") {
+        container.classList.add("grid", "grid-cols-1", "sm:grid-cols-2", "gap-6");
+      } else {
+        container.classList.remove("grid", "grid-cols-1", "sm:grid-cols-2", "gap-6");
+      }
+    });
+  }
+
+  listViewRadio.addEventListener("change", () => setView("List"));
+  gridViewRadio.addEventListener("change", () => setView("Grid"));
+});
+</script>
+{% endblock %}

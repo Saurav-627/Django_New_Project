@@ -1,0 +1,36 @@
+{% extends "landing_page/base.html" %}
+
+{% block title %}TrikonED{% endblock %}
+
+{% block content %}
+<main class="flex-grow">
+    <div class="py-16">
+        <div class="flex flex-col items-center text-center">
+            <div class="w-full max-w-4xl">
+                <div class="relative rounded-xl overflow-hidden shadow-2xl" style="background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%);">
+                    <div class="p-8 sm:p-12 lg:p-16">
+                        <div class="flex flex-col gap-6 items-center relative z-10">
+                            <div class="flex flex-col gap-4 text-center">
+                                <h1 class="text-4xl font-black leading-tight tracking-tighter sm:text-5xl lg:text-6xl text-slate-900">
+                                    Find Your Dream University in the UAE
+                                </h1>
+                                <p class="text-lg font-normal text-slate-600 max-w-2xl mx-auto">
+                                    TrikonED is a student-friendly platform that lists all universities in the UAE, allowing users to browse, explore details, and submit application data.
+                                </p>
+                            </div>
+                            <a href="{% url 'landing_page:university_list' %}" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-6 bg-primary text-white text-base font-bold shadow-lg hover:bg-primary/90 transition-all duration-300 transform hover:scale-105">
+                                <span class="truncate">Explore Universities</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="absolute inset-0 z-0 opacity-10">
+                        <img class="w-full h-full object-cover"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmbG2FSmFUBY8YWHVNiQ4pMtBW9BLnI1DFr-70snsfqi-UrfJ_NHiK3smEBqMpQVneh_cvke2yxBrvZlysuXMmcdwXUC_hFd89c3IAxZqkp_-aN9IFmEMU8hmcKbErZJeog-hjkZkMna_4Dtdab3VdBc9wiqwgBn1z8AUeCYvBKIJwkI1-6sXXLjOn4tSIUGezREqbXvgIZNQ8rN6E4GdnL0_zs-crcwK9yUlXmB4E1OxVk69f8EMWN3M8Q-9ELBv1nwQl6fGkqUqB"
+                             alt="Abstract academic illustration" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}
